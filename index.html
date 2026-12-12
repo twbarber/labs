@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Labs — Tyler Barber</title>
+  <meta name="description" content="Interactive experiments by Tyler Barber. Compare six versions of digital rain and share a frame.">
+  <meta property="og:image" content="https://twbarber.com/labs/digital-rain/previews/6.webp">
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="labs.css">
+  <script src="labs.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="name" href="https://twbarber.com/">
+      <svg width="28" height="28" viewBox="0 0 28 28" fill="currentColor" aria-hidden="true">
+        <path d="M0 3h28v5H0zm6 8h5v14H6zm8 0h9a4 4 0 0 1 2.6 7 4 4 0 0 1-2.6 7h-9zm5 3.5v2h3v-2zm0 5v2h3v-2z" fill-rule="evenodd"/>
+      </svg>
+      Tyler Barber
+    </a>
+    <nav aria-label="Main">
+      <a href="https://twbarber.com/">Home</a>
+      <a href="https://twbarber.com/projects/">Projects</a>
+      <a href="./" aria-current="page">Labs</a>
+    </nav>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="labs">
+      <h1 id="labs">Labs<img src="mark.svg" alt=""></h1>
+      <p>I’m exploring how to share an idea by letting you play with it. Each experiment starts with one of my side projects.</p>
+    </section>
+    <article aria-labelledby="rain">
+      <img class="art" src="digital-rain/previews/6.webp" alt="Glowing green glyphs falling in columns against black" fetchpriority="high">
+      <div class="details">
+        <div class="label">Experiment 001 <span></span> Motion</div>
+        <h2 id="rain">Digital Rain</h2>
+        <p>What makes the falling code in <em>The Matrix</em> feel alive? Compare six versions of my Herdr animation with the original, frame by frame.</p>
+        <div class="actions">
+          <a class="open" href="digital-rain/">Open experiment
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>
+          </a>
+          <button id="copy" type="button" aria-label="Copy experiment link" title="Copy experiment link" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 13.5 4-4M8 9l-3.5 3.5a5 5 0 0 0 7 7L15 16m1-1 3.5-3.5a5 5 0 0 0-7-7L9 8"/></svg>
+          </button>
+          <output role="status"></output>
+        </div>
+      </div>
+      <div class="preview" role="group" aria-label="Preview iterations" hidden>
+        <button aria-label="Previous iteration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+        <span aria-live="polite" aria-atomic="true"><b>06</b> Smooth motion</span>
+        <button aria-label="Next iteration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+      </div>
+    </article>
+  </main>
+  <footer>
+    <a href="mailto:dev@twbarber.com">Send me an idea <span>↗</span></a>
+    <a href="https://github.com/twbarber/labs">View source <span>↗</span></a>
+  </footer>
+</body>
+</html>
